@@ -1063,6 +1063,7 @@ describe('Test completions', () => {
 			['<div>($db.)</div>', 0, 11],
 			['<div>ul::l</div>', 0, 10],
 			['<div', 0, 4],
+			['<custom-tag', 0, 11],
 			['<div>ul:</div>', 0, 8] // https://github.com/Microsoft/vscode/issues/49376
 		];
 		testCases.forEach(([content, positionLine, positionChar]) => {
