@@ -266,7 +266,7 @@ function makeSnippetSuggestion(
 
 function getCurrentWord(currentLineTillPosition: string): string | undefined {
 	if (currentLineTillPosition) {
-		const matches = currentLineTillPosition.match(/[\w,:,-,\.]*$/)
+		const matches = currentLineTillPosition.match(/[\w,:,\-,\.]*$/)
 		if (matches) {
 			return matches[0];
 		}
